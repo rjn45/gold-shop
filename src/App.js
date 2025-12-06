@@ -12,7 +12,7 @@ function App() {
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
-            {/* Additional routes later (product, blog, category) */}
+  
           </Routes>
         </main>
       </div>

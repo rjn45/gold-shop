@@ -13,12 +13,11 @@ export default function Home() {
         <AboutSection 
             about="RTK Gold Shop offers traditional and modern jewellery crafted with precision and passion. Explore premium gold ornaments, customised designs, and more."
         />
-        {/* <Categories /> */}
 
         <TrendingProducts />
-        {/* ============================== */}
-{/*       PRODUCTS BY CATEGORY     */}
-{/* ============================== */}
+
+    {/*PRODUCTS BY CATEGORY*/}
+
 <section className="category-section">
   <h2 className="section-title">Products by Category</h2>
 
@@ -45,9 +44,8 @@ export default function Home() {
   </div>
 </section>
 
-{/* ============================== */}
-{/*           BLOGS SECTION        */}
-{/* ============================== */}
+{/*BLOGS SECTION*/}
+
 <section className="blogs-section">
   <h2 className="section-title">Latest Blogs</h2>
 
@@ -77,9 +75,9 @@ export default function Home() {
   </div>
 </section>
 
-{/* ============================== */}
-{/*         CONTACT SECTION        */}
-{/* ============================== */}
+
+{/*CONTACT SECTION*/}
+
 <section className="contact-section">
   <h2 className="section-title">Contact Us</h2>
 
@@ -89,14 +87,14 @@ export default function Home() {
     <div className="contact-details">
       <h3>RTK Gold Shop</h3>
 
-      <p><strong>📍 Address:</strong> Ramchandi Chhaka, Kendrapara, Odisha</p>
-      <p><strong>📞 Phone:</strong> +91 9876543210</p>
-      <p><strong>✉️ Email:</strong> rtkjewellery@gmail.com</p>
+      <p><strong>Address:</strong> Berhampur</p>
+      <p><strong>Phone:</strong> +91 4561209874</p>
+      <p><strong>Email:</strong> raja@gmail.com</p>
 
-      <h4>🕒 Opening Hours</h4>
+      <h4> Opening Hours</h4>
       <p>Mon – Sun: 9:00 AM – 9:00 PM</p>
 
-      <h4>💬 Need help?</h4>
+      <h4> Need help?</h4>
       <p>Feel free to message us anytime for gold price updates or design enquiries.</p>
     </div>
 
@@ -112,9 +110,9 @@ export default function Home() {
   </div>
 </section>
 
-      {/* ============================== */}
-{/*           FOOTER               */}
-{/* ============================== */}
+      
+{/*FOOTER*/}
+
 <footer className="footer">
   <div className="footer-container">
 
@@ -139,25 +137,25 @@ export default function Home() {
     {/* Column 3 */}
     <div className="footer-col">
       <h4>Contact Info</h4>
-      <p>📍 Ramchandi Chhaka, Kendrapara, Odisha</p>
-      <p>📞 +91 9876543210</p>
-      <p>✉️ rtkjewellery@gmail.com</p>
+      <p>Berhampur</p>
+      <p>+91 1234098756</p>
+      <p>raja@gmail.com</p>
     </div>
 
     {/* Column 4 */}
     <div className="footer-col">
       <h4>Follow Us</h4>
       <div className="social-links">
-        <span>📘</span>
-        <span>📸</span>
-        <span>🎥</span>
-        <span>💬</span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
     </div>
   </div>
 
   <div className="footer-bottom">
-    © {new Date().getFullYear()} RTK Gold Shop. All Rights Reserved.
+    © {new Date().getFullYear()}Gold Shop
   </div>
 </footer>
  

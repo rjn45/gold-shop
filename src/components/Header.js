@@ -13,7 +13,7 @@ export default function Header() {
         <div className="topbar-inner container">
           <div className="top-left">
             <span className="store-name">RTK Gold Shop</span>
-            <span className="top-contact">Call: +91 98765 43210</span>
+            <span className="top-contact">Call: +91 7735721447</span>
           </div>
           <div className="top-right">
             <a href="#blogs" className="top-link">Blogs</a>
